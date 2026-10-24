@@ -1,2 +1,7 @@
-# travel-guide-docs
-Documentation and knowledge base for Harry's Travel Guide website, synchronised with BetterDocs for WordPress.
+**Travel Guide Documentation**
+
+This repository contains the documentation and FAQ content for:
+
+https://www.harryhilton.com
+
+Content is synchronised from the BetterDocs WordPress plugin and maintained through GitHub for version control and backup purposes.
