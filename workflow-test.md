@@ -1,6 +1,6 @@
 <h1>Nikon D750</h1>
 
-## title: Nikon D750
+title: Nikon D750
 
 category: Cameras 
 
