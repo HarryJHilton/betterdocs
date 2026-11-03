@@ -5,7 +5,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>The following links will be activated as the guides become available.</p>
+<p><strong>Related Guides (Under Development)</strong></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
