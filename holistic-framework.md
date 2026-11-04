@@ -51,7 +51,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:table {"hasFixedLayout":false,"className":"is-style-stripes","borderColor":"black"} -->
-<figure class="wp-block-table is-style-stripes"><table class="has-border-color has-black-border-color"><thead><tr><th>Guild Goal</th><th>Primary Objective</th><th>Recommended HQ Building</th><th>Recommended Provincial Building</th><th>Rationale</th></tr></thead><tbody><tr><td><strong>Competitive</strong></td><td>Maximise Guild Ranking &amp; VP</td><td>Fortified Guild Fieldcamp</td><td>Fortified Guild Command Posts, Fortified Barracks</td><td>The HQ building's massive VP multiplier and the provincial buildings' combined VP boosts and attrition reduction are necessary for out-earning other guilds and securing key positions</td></tr><tr><td><strong>Farming</strong>|</td><td>Maximise Member Rewards</td><td>Advanced Guild Garrison (Less costly)</td><td>Barracks, Guild Fieldcamps</td><td><br>A lower-cost HQ option combined with attrition-reducing provincial buildings allows members to fight more battles for personal rewards with less collective investment of goods</td></tr></tbody></table></figure>
+<figure class="wp-block-table is-style-stripes"><table class="has-border-color has-black-border-color"><thead><tr><th>Guild Goal</th><th>Primary Objective</th><th>Recommended HQ Building</th><th>Recommended Provincial Building</th><th>Rationale</th></tr></thead><tbody><tr><td><strong>Competitive</strong></td><td>Maximise Guild Ranking &amp; VP</td><td>Fortified Guild Fieldcamp</td><td>Fortified Guild Command Posts, Fortified Barracks</td><td>The HQ building's massive VP multiplier and the provincial buildings' combined VP boosts and attrition reduction are necessary for out-earning other guilds and securing key positions</td></tr><tr><td><strong>Farming</strong></td><td>Maximise Member Rewards</td><td>Advanced Guild Garrison (Less costly)</td><td>Barracks, Guild Fieldcamps</td><td><br>A lower-cost HQ option combined with attrition-reducing provincial buildings allows members to fight more battles for personal rewards with less collective investment of goods</td></tr></tbody></table></figure>
 <!-- /wp:table -->
 
 <!-- wp:paragraph -->
@@ -91,19 +91,41 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p>Leaders must also foster an economy that supports these actions by encouraging members to build and level GBs that contribute to the guild treasury, such as the Arc and Observatory.<br>##### B. Player-Specific Investment Priorities</p>
+<p>Leaders must also foster an economy that supports these actions by encouraging members to build and level GBs that contribute to the guild treasury, such as the Arc and Observatory.<br></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">B. Player-Specific Investment Priorities</h4>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>For many active GBG players, Great Building development follows a broadly recognisable pattern. Early investment often focuses on the Arc due to its contribution to rewards and guild support.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Combat-oriented players frequently add the Statue of Zeus as an affordable source of attack bonuses.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>As cities mature, buildings such as Alcatraz and the Arctic Orangery become increasingly valuable for sustaining large volumes of combat.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Later, the Blue Galaxy is often used to amplify collections and accelerate city development.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p> However, the optimal progression varies according to a player's objectives, play style, and stage of development.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p>For many active GBG players, Great Building development follows a broadly recognisable pattern.<br>- Early investment often focuses on the Arc due to its contribution to rewards and guild support.<br>- Combat-oriented players frequently add the Statue of Zeus as an affordable source of attack bonuses.<br>- As cities mature, buildings such as Alcatraz and the Arctic Orangery become increasingly valuable for sustaining large volumes of combat.<br>- Later, the Blue Galaxy is often used to amplify collections and accelerate city development.</p>
+<p>The analysis demonstrates that buildings are not a peripheral mechanic in Forge of Empires Guild Battlegrounds but the very core of its strategic depth. They are the nexus between individual city development and collective guild success, defining a guild's economic strength, military endurance, and its ultimate standing in the league. </p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p>However, the optimal progression varies according to a player's objectives, play style, and stage of development.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p>The analysis demonstrates that buildings are not a peripheral mechanic in Forge of Empires Guild Battlegrounds but the very core of its strategic depth. They are the nexus between individual city development and collective guild success, defining a guild's economic strength, military endurance, and its ultimate standing in the league. Success in GBG is a testament to a guild's ability to operate as a cohesive economic and tactical unit, fuelled by the contributions of each player's strategically developed city. Victory is not merely about fighting; it is about building a city and a guild that are meticulously optimized to succeed.</p>
+<p>Success in GBG is a testament to a guild's ability to operate as a cohesive economic and tactical unit, fuelled by the contributions of each player's strategically developed city. Victory is not merely about fighting; it is about building a city and a guild that are meticulously optimized to succeed.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
