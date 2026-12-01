@@ -33,3 +33,21 @@ def test_function_outside_functions_is_error():
     root, diagnostics = parse_document(":::function CITY\n## City\n:::\n")
     diagnostics.extend(validate(root))
     assert any(item.level == "error" for item in diagnostics)
+
+def test_slider_container_is_parsed():
+    source = """:::slider
+![[FOE/Yukitomo/IMG_1561.webp]]
+![[FOE/Yukitomo/IMG_1562.webp]]
+:::"""
+
+    root, diagnostics = parse_document(source)
+
+    assert diagnostics == []
+    assert len(root.children) == 1
+
+    slider = root.children[0]
+    assert slider.kind == "slider"
+    assert slider.children[0].lines == [
+        "![[FOE/Yukitomo/IMG_1561.webp]]",
+        "![[FOE/Yukitomo/IMG_1562.webp]]",
+    ]

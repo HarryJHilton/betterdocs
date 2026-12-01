@@ -1,0 +1,2169 @@
+{
+    "schema_version": 1,
+    "site": {
+        "url": "https://harryhilton.com",
+        "uploads_url": "https://harryhilton.com/wp-content/uploads"
+    },
+    "media": {
+        "FOE/Camelot-Pendragon/IMG_1574.webp": {
+            "attachment_id": 52295,
+            "canonical_path": "FOE/Camelot-Pendragon/IMG_1574.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1574.webp",
+            "mime_type": "image/webp",
+            "title": "IMG_1574",
+            "alt_text": "Building Management screen for Ascended Sword in the Lake, showing required upgrade items and matching items in inventory.",
+            "caption": null,
+            "width": 2388,
+            "height": 1668,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 210,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1574-300x210.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 715,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1574-1024x715.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 105,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1574-150x105.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 536,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1574-768x536.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1574-200x200.webp"
+                },
+                "2048x2048": {
+                    "width": 2048,
+                    "height": 1431,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1574-2048x1431.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 251,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1574-360x251.webp"
+                }
+            }
+        },
+        "FOE/Camelot-Pendragon/IMG_1575.webp": {
+            "attachment_id": 52294,
+            "canonical_path": "FOE/Camelot-Pendragon/IMG_1575.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1575.webp",
+            "mime_type": "image/webp",
+            "title": "IMG_1575",
+            "alt_text": "Legends of Camelot Selection Kit offering a choice between Knight Round Table and Sword in the Lake.",
+            "caption": null,
+            "width": 2388,
+            "height": 1668,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 210,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1575-300x210.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 715,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1575-1024x715.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 105,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1575-150x105.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 536,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1575-768x536.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1575-200x200.webp"
+                },
+                "2048x2048": {
+                    "width": 2048,
+                    "height": 1431,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1575-2048x1431.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 251,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1575-360x251.webp"
+                }
+            }
+        },
+        "FOE/Camelot-Pendragon/IMG_1576.webp": {
+            "attachment_id": 52293,
+            "canonical_path": "FOE/Camelot-Pendragon/IMG_1576.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1576.webp",
+            "mime_type": "image/webp",
+            "title": "IMG_1576",
+            "alt_text": "Fragments window showing 58 of 100 fragments collected towards a Legends of Camelot Selection Kit.",
+            "caption": null,
+            "width": 2388,
+            "height": 1668,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 210,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1576-300x210.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 715,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1576-1024x715.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 105,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1576-150x105.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 536,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1576-768x536.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1576-200x200.webp"
+                },
+                "2048x2048": {
+                    "width": 2048,
+                    "height": 1431,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1576-2048x1431.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 251,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1576-360x251.webp"
+                }
+            }
+        },
+        "FOE/Camelot-Pendragon/IMG_1577.webp": {
+            "attachment_id": 52292,
+            "canonical_path": "FOE/Camelot-Pendragon/IMG_1577.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1577.webp",
+            "mime_type": "image/webp",
+            "title": "IMG_1577",
+            "alt_text": "Legends of Camelot Selection Kit offering a choice between Knight Round Table and Sword in the Lake.",
+            "caption": null,
+            "width": 2388,
+            "height": 1668,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 210,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1577-300x210.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 715,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1577-1024x715.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 105,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1577-150x105.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 536,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1577-768x536.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1577-200x200.webp"
+                },
+                "2048x2048": {
+                    "width": 2048,
+                    "height": 1431,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1577-2048x1431.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 251,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1577-360x251.webp"
+                }
+            }
+        },
+        "FOE/Camelot-Pendragon/IMG_1578.webp": {
+            "attachment_id": 52291,
+            "canonical_path": "FOE/Camelot-Pendragon/IMG_1578.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1578.webp",
+            "mime_type": "image/webp",
+            "title": "IMG_1578",
+            "alt_text": "Forge of Empires city view showing the area containing the Camelot buildings.",
+            "caption": null,
+            "width": 2388,
+            "height": 1668,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 210,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1578-300x210.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 715,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1578-1024x715.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 105,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1578-150x105.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 536,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1578-768x536.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1578-200x200.webp"
+                },
+                "2048x2048": {
+                    "width": 2048,
+                    "height": 1431,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1578-2048x1431.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 251,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1578-360x251.webp"
+                }
+            }
+        },
+        "FOE/Camelot-Pendragon/IMG_1579.webp": {
+            "attachment_id": 52290,
+            "canonical_path": "FOE/Camelot-Pendragon/IMG_1579.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1579.webp",
+            "mime_type": "image/webp",
+            "title": "IMG_1579",
+            "alt_text": "Forge of Empires city view showing the Camelot building area from a different position.",
+            "caption": null,
+            "width": 2388,
+            "height": 1668,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 210,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1579-300x210.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 715,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1579-1024x715.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 105,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1579-150x105.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 536,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1579-768x536.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1579-200x200.webp"
+                },
+                "2048x2048": {
+                    "width": 2048,
+                    "height": 1431,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1579-2048x1431.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 251,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1579-360x251.webp"
+                }
+            }
+        },
+        "FOE/Camelot-Pendragon/IMG_1580.webp": {
+            "attachment_id": 52289,
+            "canonical_path": "FOE/Camelot-Pendragon/IMG_1580.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1580.webp",
+            "mime_type": "image/webp",
+            "title": "IMG_1580",
+            "alt_text": "Building Management screen for Pendragon's Throne of Camelot, showing required upgrade items and matching inventory items.",
+            "caption": null,
+            "width": 2388,
+            "height": 1668,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 210,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1580-300x210.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 715,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1580-1024x715.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 105,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1580-150x105.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 536,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1580-768x536.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1580-200x200.webp"
+                },
+                "2048x2048": {
+                    "width": 2048,
+                    "height": 1431,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1580-2048x1431.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 251,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1580-360x251.webp"
+                }
+            }
+        },
+        "FOE/Camelot-Pendragon/IMG_1581.webp": {
+            "attachment_id": 52288,
+            "canonical_path": "FOE/Camelot-Pendragon/IMG_1581.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1581.webp",
+            "mime_type": "image/webp",
+            "title": "IMG_1581",
+            "alt_text": "Building Management screen for Pendragon's Throne of Camelot, showing required upgrade items and matching inventory items.",
+            "caption": null,
+            "width": 2388,
+            "height": 1668,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 210,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1581-300x210.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 715,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1581-1024x715.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 105,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1581-150x105.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 536,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1581-768x536.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1581-200x200.webp"
+                },
+                "2048x2048": {
+                    "width": 2048,
+                    "height": 1431,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1581-2048x1431.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 251,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1581-360x251.webp"
+                }
+            }
+        },
+        "FOE/Camelot-Pendragon/IMG_1582.webp": {
+            "attachment_id": 52287,
+            "canonical_path": "FOE/Camelot-Pendragon/IMG_1582.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1582.webp",
+            "mime_type": "image/webp",
+            "title": "IMG_1582",
+            "alt_text": "Forge of Empires city view showing Camelot buildings.",
+            "caption": null,
+            "width": 2388,
+            "height": 1668,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 210,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1582-300x210.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 715,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1582-1024x715.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 105,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1582-150x105.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 536,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1582-768x536.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1582-200x200.webp"
+                },
+                "2048x2048": {
+                    "width": 2048,
+                    "height": 1431,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1582-2048x1431.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 251,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1582-360x251.webp"
+                }
+            }
+        },
+        "FOE/Camelot-Pendragon/IMG_1583.webp": {
+            "attachment_id": 52286,
+            "canonical_path": "FOE/Camelot-Pendragon/IMG_1583.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1583.webp",
+            "mime_type": "image/webp",
+            "title": "IMG_1583",
+            "alt_text": "Forge of Empires city view centred on a Camelot building.",
+            "caption": null,
+            "width": 2388,
+            "height": 1668,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 210,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1583-300x210.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 715,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1583-1024x715.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 105,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1583-150x105.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 536,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1583-768x536.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1583-200x200.webp"
+                },
+                "2048x2048": {
+                    "width": 2048,
+                    "height": 1431,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1583-2048x1431.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 251,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1583-360x251.webp"
+                }
+            }
+        },
+        "FOE/Camelot-Pendragon/IMG_1584.webp": {
+            "attachment_id": 52285,
+            "canonical_path": "FOE/Camelot-Pendragon/IMG_1584.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1584.webp",
+            "mime_type": "image/webp",
+            "title": "IMG_1584",
+            "alt_text": "Crown of Camelot Platinum Upgrade Kit screen showing available Camelot upgrade choices.",
+            "caption": null,
+            "width": 2388,
+            "height": 1668,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 210,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1584-300x210.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 715,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1584-1024x715.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 105,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1584-150x105.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 536,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1584-768x536.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1584-200x200.webp"
+                },
+                "2048x2048": {
+                    "width": 2048,
+                    "height": 1431,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1584-2048x1431.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 251,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1584-360x251.webp"
+                }
+            }
+        },
+        "FOE/Camelot-Pendragon/IMG_1585.webp": {
+            "attachment_id": 52284,
+            "canonical_path": "FOE/Camelot-Pendragon/IMG_1585.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1585.webp",
+            "mime_type": "image/webp",
+            "title": "IMG_1585",
+            "alt_text": "Noble Camelot Silver Upgrade Kit screen showing available Camelot upgrade choices.",
+            "caption": null,
+            "width": 2388,
+            "height": 1668,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 210,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1585-300x210.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 715,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1585-1024x715.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 105,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1585-150x105.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 536,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1585-768x536.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1585-200x200.webp"
+                },
+                "2048x2048": {
+                    "width": 2048,
+                    "height": 1431,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1585-2048x1431.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 251,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1585-360x251.webp"
+                }
+            }
+        },
+        "FOE/Camelot-Pendragon/IMG_1586.webp": {
+            "attachment_id": 52283,
+            "canonical_path": "FOE/Camelot-Pendragon/IMG_1586.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1586.webp",
+            "mime_type": "image/webp",
+            "title": "IMG_1586",
+            "alt_text": "Fragments window showing 200 of 1000 fragments collected towards a Pendragon's Throne of Camelot Upgrade Kit.",
+            "caption": null,
+            "width": 2388,
+            "height": 1668,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 210,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1586-300x210.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 715,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1586-1024x715.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 105,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1586-150x105.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 536,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1586-768x536.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1586-200x200.webp"
+                },
+                "2048x2048": {
+                    "width": 2048,
+                    "height": 1431,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1586-2048x1431.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 251,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1586-360x251.webp"
+                }
+            }
+        },
+        "FOE/Camelot-Pendragon/IMG_1587.webp": {
+            "attachment_id": 52282,
+            "canonical_path": "FOE/Camelot-Pendragon/IMG_1587.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1587.webp",
+            "mime_type": "image/webp",
+            "title": "IMG_1587",
+            "alt_text": "Pendragon's Throne of Camelot Upgrade Kit screen showing available Pendragon upgrade choices.",
+            "caption": null,
+            "width": 2388,
+            "height": 1668,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 210,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1587-300x210.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 715,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1587-1024x715.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 105,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1587-150x105.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 536,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1587-768x536.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1587-200x200.webp"
+                },
+                "2048x2048": {
+                    "width": 2048,
+                    "height": 1431,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1587-2048x1431.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 251,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1587-360x251.webp"
+                }
+            }
+        },
+        "FOE/Camelot-Pendragon/IMG_1588.webp": {
+            "attachment_id": 52281,
+            "canonical_path": "FOE/Camelot-Pendragon/IMG_1588.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1588.webp",
+            "mime_type": "image/webp",
+            "title": "IMG_1588",
+            "alt_text": "Fragments window showing 125 of 150 fragments collected towards a Royal Camelot Golden Upgrade Kit.",
+            "caption": null,
+            "width": 2388,
+            "height": 1668,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 210,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1588-300x210.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 715,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1588-1024x715.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 105,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1588-150x105.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 536,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1588-768x536.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1588-200x200.webp"
+                },
+                "2048x2048": {
+                    "width": 2048,
+                    "height": 1431,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1588-2048x1431.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 251,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1588-360x251.webp"
+                }
+            }
+        },
+        "FOE/Camelot-Pendragon/IMG_1589.webp": {
+            "attachment_id": 52280,
+            "canonical_path": "FOE/Camelot-Pendragon/IMG_1589.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1589.webp",
+            "mime_type": "image/webp",
+            "title": "IMG_1589",
+            "alt_text": "Royal Camelot Golden Upgrade Kit screen showing available Camelot upgrade choices.",
+            "caption": null,
+            "width": 2388,
+            "height": 1668,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 210,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1589-300x210.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 715,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1589-1024x715.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 105,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1589-150x105.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 536,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1589-768x536.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1589-200x200.webp"
+                },
+                "2048x2048": {
+                    "width": 2048,
+                    "height": 1431,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1589-2048x1431.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 251,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1589-360x251.webp"
+                }
+            }
+        },
+        "FOE/Camelot-Pendragon/IMG_1590.webp": {
+            "attachment_id": 52279,
+            "canonical_path": "FOE/Camelot-Pendragon/IMG_1590.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1590.webp",
+            "mime_type": "image/webp",
+            "title": "IMG_1590",
+            "alt_text": "Fragments window showing 145 of 150 fragments collected towards a Camelot Selection Kit.",
+            "caption": null,
+            "width": 2388,
+            "height": 1668,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 210,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1590-300x210.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 715,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1590-1024x715.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 105,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1590-150x105.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 536,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1590-768x536.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1590-200x200.webp"
+                },
+                "2048x2048": {
+                    "width": 2048,
+                    "height": 1431,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1590-2048x1431.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 251,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1590-360x251.webp"
+                }
+            }
+        },
+        "FOE/Camelot-Pendragon/IMG_1591.webp": {
+            "attachment_id": 52278,
+            "canonical_path": "FOE/Camelot-Pendragon/IMG_1591.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1591.webp",
+            "mime_type": "image/webp",
+            "title": "IMG_1591",
+            "alt_text": "Camelot Selection Kit offering a choice between Camelot and a Camelot Upgrade Kit.",
+            "caption": null,
+            "width": 2388,
+            "height": 1668,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 210,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1591-300x210.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 715,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1591-1024x715.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 105,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1591-150x105.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 536,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1591-768x536.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1591-200x200.webp"
+                },
+                "2048x2048": {
+                    "width": 2048,
+                    "height": 1431,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1591-2048x1431.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 251,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1591-360x251.webp"
+                }
+            }
+        },
+        "FOE/Camelot-Pendragon/IMG_1592.webp": {
+            "attachment_id": 52277,
+            "canonical_path": "FOE/Camelot-Pendragon/IMG_1592.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1592.webp",
+            "mime_type": "image/webp",
+            "title": "IMG_1592",
+            "alt_text": "Camelot Upgrade Kit screen showing available Camelot upgrade choices.",
+            "caption": null,
+            "width": 2388,
+            "height": 1668,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 210,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1592-300x210.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 715,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1592-1024x715.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 105,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1592-150x105.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 536,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1592-768x536.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1592-200x200.webp"
+                },
+                "2048x2048": {
+                    "width": 2048,
+                    "height": 1431,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1592-2048x1431.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 251,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Camelot-Pendragon/IMG_1592-360x251.webp"
+                }
+            }
+        },
+        "FOE/Intelligence-relay/IMG_1599.webp": {
+            "attachment_id": 52298,
+            "canonical_path": "FOE/Intelligence-relay/IMG_1599.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Intelligence-relay/IMG_1599.webp",
+            "mime_type": "image/webp",
+            "title": "IMG_1599",
+            "alt_text": "Forge of Empires Storage screen showing the Intelligence Relay item and its available actions.",
+            "caption": null,
+            "width": 2388,
+            "height": 1668,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 210,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Intelligence-relay/IMG_1599-300x210.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 715,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Intelligence-relay/IMG_1599-1024x715.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 105,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Intelligence-relay/IMG_1599-150x105.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 536,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Intelligence-relay/IMG_1599-768x536.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Intelligence-relay/IMG_1599-200x200.webp"
+                },
+                "2048x2048": {
+                    "width": 2048,
+                    "height": 1431,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Intelligence-relay/IMG_1599-2048x1431.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 251,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Intelligence-relay/IMG_1599-360x251.webp"
+                }
+            }
+        },
+        "FOE/Intelligence-relay/IMG_1600.webp": {
+            "attachment_id": 52297,
+            "canonical_path": "FOE/Intelligence-relay/IMG_1600.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Intelligence-relay/IMG_1600.webp",
+            "mime_type": "image/webp",
+            "title": "IMG_1600",
+            "alt_text": "Intelligence Relay Selection Kit showing two available Intelligence Relay building choices.",
+            "caption": null,
+            "width": 2388,
+            "height": 1668,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 210,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Intelligence-relay/IMG_1600-300x210.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 715,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Intelligence-relay/IMG_1600-1024x715.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 105,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Intelligence-relay/IMG_1600-150x105.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 536,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Intelligence-relay/IMG_1600-768x536.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Intelligence-relay/IMG_1600-200x200.webp"
+                },
+                "2048x2048": {
+                    "width": 2048,
+                    "height": 1431,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Intelligence-relay/IMG_1600-2048x1431.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 251,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Intelligence-relay/IMG_1600-360x251.webp"
+                }
+            }
+        },
+        "FOE/Intelligence-relay/IMG_1601.webp": {
+            "attachment_id": 52296,
+            "canonical_path": "FOE/Intelligence-relay/IMG_1601.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Intelligence-relay/IMG_1601.webp",
+            "mime_type": "image/webp",
+            "title": "IMG_1601",
+            "alt_text": "Forge of Empires city view showing the area containing the Intelligence Relay.",
+            "caption": null,
+            "width": 2388,
+            "height": 1668,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 210,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Intelligence-relay/IMG_1601-300x210.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 715,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Intelligence-relay/IMG_1601-1024x715.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 105,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Intelligence-relay/IMG_1601-150x105.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 536,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Intelligence-relay/IMG_1601-768x536.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Intelligence-relay/IMG_1601-200x200.webp"
+                },
+                "2048x2048": {
+                    "width": 2048,
+                    "height": 1431,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Intelligence-relay/IMG_1601-2048x1431.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 251,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Intelligence-relay/IMG_1601-360x251.webp"
+                }
+            }
+        },
+        "FOE/Interface/IMG_1559.webp": {
+            "attachment_id": 52262,
+            "canonical_path": "FOE/Interface/IMG_1559.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Interface/IMG_1559.webp",
+            "mime_type": "image/webp",
+            "title": "IMG_1559",
+            "alt_text": "Forge of Empires city interface with the Building Management toolbar open along the bottom of the screen.",
+            "caption": null,
+            "width": 2388,
+            "height": 1668,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 210,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Interface/IMG_1559-300x210.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 715,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Interface/IMG_1559-1024x715.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 105,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Interface/IMG_1559-150x105.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 536,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Interface/IMG_1559-768x536.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Interface/IMG_1559-200x200.webp"
+                },
+                "2048x2048": {
+                    "width": 2048,
+                    "height": 1431,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Interface/IMG_1559-2048x1431.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 251,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Interface/IMG_1559-360x251.webp"
+                }
+            }
+        },
+        "FOE/Interface/IMG_1595.webp": {
+            "attachment_id": 52261,
+            "canonical_path": "FOE/Interface/IMG_1595.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Interface/IMG_1595.webp",
+            "mime_type": "image/webp",
+            "title": "IMG_1595",
+            "alt_text": "Forge of Empires city view showing an open area with buildings, roads and shoreline.",
+            "caption": null,
+            "width": 2388,
+            "height": 1668,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 210,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Interface/IMG_1595-300x210.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 715,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Interface/IMG_1595-1024x715.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 105,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Interface/IMG_1595-150x105.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 536,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Interface/IMG_1595-768x536.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Interface/IMG_1595-200x200.webp"
+                },
+                "2048x2048": {
+                    "width": 2048,
+                    "height": 1431,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Interface/IMG_1595-2048x1431.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 251,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Interface/IMG_1595-360x251.webp"
+                }
+            }
+        },
+        "FOE/Interface/IMG_1596.webp": {
+            "attachment_id": 52260,
+            "canonical_path": "FOE/Interface/IMG_1596.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Interface/IMG_1596.webp",
+            "mime_type": "image/webp",
+            "title": "IMG_1596",
+            "alt_text": "Forge of Empires city view showing buildings and roads in the same area.",
+            "caption": null,
+            "width": 2388,
+            "height": 1668,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 210,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Interface/IMG_1596-300x210.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 715,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Interface/IMG_1596-1024x715.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 105,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Interface/IMG_1596-150x105.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 536,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Interface/IMG_1596-768x536.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Interface/IMG_1596-200x200.webp"
+                },
+                "2048x2048": {
+                    "width": 2048,
+                    "height": 1431,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Interface/IMG_1596-2048x1431.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 251,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Interface/IMG_1596-360x251.webp"
+                }
+            }
+        },
+        "FOE/Lagoon-hideout/IMG_1568.webp": {
+            "attachment_id": 52304,
+            "canonical_path": "FOE/Lagoon-hideout/IMG_1568.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Lagoon-hideout/IMG_1568.webp",
+            "mime_type": "image/webp",
+            "title": "IMG_1568",
+            "alt_text": "Building Management screen for Lagoon Hideout, showing the building level, required upgrade items and matching inventory items.",
+            "caption": null,
+            "width": 2388,
+            "height": 1668,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 210,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Lagoon-hideout/IMG_1568-300x210.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 715,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Lagoon-hideout/IMG_1568-1024x715.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 105,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Lagoon-hideout/IMG_1568-150x105.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 536,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Lagoon-hideout/IMG_1568-768x536.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Lagoon-hideout/IMG_1568-200x200.webp"
+                },
+                "2048x2048": {
+                    "width": 2048,
+                    "height": 1431,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Lagoon-hideout/IMG_1568-2048x1431.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 251,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Lagoon-hideout/IMG_1568-360x251.webp"
+                }
+            }
+        },
+        "FOE/Lagoon-hideout/IMG_1569.webp": {
+            "attachment_id": 52303,
+            "canonical_path": "FOE/Lagoon-hideout/IMG_1569.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Lagoon-hideout/IMG_1569.webp",
+            "mime_type": "image/webp",
+            "title": "IMG_1569",
+            "alt_text": "Lagoon Stronghold Golden Upgrade Kit screen showing available Lagoon Hideout upgrade choices.",
+            "caption": null,
+            "width": 2388,
+            "height": 1668,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 210,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Lagoon-hideout/IMG_1569-300x210.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 715,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Lagoon-hideout/IMG_1569-1024x715.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 105,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Lagoon-hideout/IMG_1569-150x105.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 536,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Lagoon-hideout/IMG_1569-768x536.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Lagoon-hideout/IMG_1569-200x200.webp"
+                },
+                "2048x2048": {
+                    "width": 2048,
+                    "height": 1431,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Lagoon-hideout/IMG_1569-2048x1431.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 251,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Lagoon-hideout/IMG_1569-360x251.webp"
+                }
+            }
+        },
+        "FOE/Lagoon-hideout/IMG_1570.webp": {
+            "attachment_id": 52302,
+            "canonical_path": "FOE/Lagoon-hideout/IMG_1570.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Lagoon-hideout/IMG_1570.webp",
+            "mime_type": "image/webp",
+            "title": "IMG_1570",
+            "alt_text": "Lagoon Hideout Upgrade Kit screen showing several available building upgrade levels.",
+            "caption": null,
+            "width": 2388,
+            "height": 1668,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 210,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Lagoon-hideout/IMG_1570-300x210.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 715,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Lagoon-hideout/IMG_1570-1024x715.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 105,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Lagoon-hideout/IMG_1570-150x105.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 536,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Lagoon-hideout/IMG_1570-768x536.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Lagoon-hideout/IMG_1570-200x200.webp"
+                },
+                "2048x2048": {
+                    "width": 2048,
+                    "height": 1431,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Lagoon-hideout/IMG_1570-2048x1431.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 251,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Lagoon-hideout/IMG_1570-360x251.webp"
+                }
+            }
+        },
+        "FOE/Lagoon-hideout/IMG_1571.webp": {
+            "attachment_id": 52301,
+            "canonical_path": "FOE/Lagoon-hideout/IMG_1571.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Lagoon-hideout/IMG_1571.webp",
+            "mime_type": "image/webp",
+            "title": "IMG_1571",
+            "alt_text": "Fragments window showing progress towards a Lagoon Hideout Selection Kit.",
+            "caption": null,
+            "width": 2388,
+            "height": 1668,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 210,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Lagoon-hideout/IMG_1571-300x210.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 715,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Lagoon-hideout/IMG_1571-1024x715.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 105,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Lagoon-hideout/IMG_1571-150x105.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 536,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Lagoon-hideout/IMG_1571-768x536.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Lagoon-hideout/IMG_1571-200x200.webp"
+                },
+                "2048x2048": {
+                    "width": 2048,
+                    "height": 1431,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Lagoon-hideout/IMG_1571-2048x1431.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 251,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Lagoon-hideout/IMG_1571-360x251.webp"
+                }
+            }
+        },
+        "FOE/Lagoon-hideout/IMG_1572.webp": {
+            "attachment_id": 52300,
+            "canonical_path": "FOE/Lagoon-hideout/IMG_1572.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Lagoon-hideout/IMG_1572.webp",
+            "mime_type": "image/webp",
+            "title": "IMG_1572",
+            "alt_text": "Lagoon Hideout Upgrade Kit screen showing several available building upgrade levels.",
+            "caption": null,
+            "width": 2388,
+            "height": 1668,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 210,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Lagoon-hideout/IMG_1572-300x210.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 715,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Lagoon-hideout/IMG_1572-1024x715.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 105,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Lagoon-hideout/IMG_1572-150x105.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 536,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Lagoon-hideout/IMG_1572-768x536.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Lagoon-hideout/IMG_1572-200x200.webp"
+                },
+                "2048x2048": {
+                    "width": 2048,
+                    "height": 1431,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Lagoon-hideout/IMG_1572-2048x1431.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 251,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Lagoon-hideout/IMG_1572-360x251.webp"
+                }
+            }
+        },
+        "FOE/Lagoon-hideout/IMG_1573.webp": {
+            "attachment_id": 52299,
+            "canonical_path": "FOE/Lagoon-hideout/IMG_1573.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Lagoon-hideout/IMG_1573.webp",
+            "mime_type": "image/webp",
+            "title": "IMG_1573",
+            "alt_text": "Forge of Empires city view centred on the Lagoon Hideout building.",
+            "caption": null,
+            "width": 2388,
+            "height": 1668,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 210,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Lagoon-hideout/IMG_1573-300x210.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 715,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Lagoon-hideout/IMG_1573-1024x715.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 105,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Lagoon-hideout/IMG_1573-150x105.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 536,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Lagoon-hideout/IMG_1573-768x536.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Lagoon-hideout/IMG_1573-200x200.webp"
+                },
+                "2048x2048": {
+                    "width": 2048,
+                    "height": 1431,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Lagoon-hideout/IMG_1573-2048x1431.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 251,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Lagoon-hideout/IMG_1573-360x251.webp"
+                }
+            }
+        },
+        "FOE/Pagan-harvest/IMG_1597.webp": {
+            "attachment_id": 52264,
+            "canonical_path": "FOE/Pagan-harvest/IMG_1597.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Pagan-harvest/IMG_1597.webp",
+            "mime_type": "image/webp",
+            "title": "IMG_1597",
+            "alt_text": "Forge of Empires Storage screen showing Pagan Harvest and other selection kits.",
+            "caption": null,
+            "width": 2388,
+            "height": 1668,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 210,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Pagan-harvest/IMG_1597-300x210.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 715,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Pagan-harvest/IMG_1597-1024x715.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 105,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Pagan-harvest/IMG_1597-150x105.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 536,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Pagan-harvest/IMG_1597-768x536.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Pagan-harvest/IMG_1597-200x200.webp"
+                },
+                "2048x2048": {
+                    "width": 2048,
+                    "height": 1431,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Pagan-harvest/IMG_1597-2048x1431.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 251,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Pagan-harvest/IMG_1597-360x251.webp"
+                }
+            }
+        },
+        "FOE/Pagan-harvest/IMG_1598.webp": {
+            "attachment_id": 52263,
+            "canonical_path": "FOE/Pagan-harvest/IMG_1598.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Pagan-harvest/IMG_1598.webp",
+            "mime_type": "image/webp",
+            "title": "IMG_1598",
+            "alt_text": "Pagan Harvest Selection Kit offering a choice between Rune Garden and Shiny Silver.",
+            "caption": null,
+            "width": 2388,
+            "height": 1668,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 210,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Pagan-harvest/IMG_1598-300x210.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 715,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Pagan-harvest/IMG_1598-1024x715.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 105,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Pagan-harvest/IMG_1598-150x105.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 536,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Pagan-harvest/IMG_1598-768x536.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Pagan-harvest/IMG_1598-200x200.webp"
+                },
+                "2048x2048": {
+                    "width": 2048,
+                    "height": 1431,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Pagan-harvest/IMG_1598-2048x1431.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 251,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Pagan-harvest/IMG_1598-360x251.webp"
+                }
+            }
+        },
+        "FOE/Unused-evidence/IMG_1560.webp": {
+            "attachment_id": 52276,
+            "canonical_path": "FOE/Unused-evidence/IMG_1560.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Unused-evidence/IMG_1560.webp",
+            "mime_type": "image/webp",
+            "title": "IMG_1560",
+            "alt_text": "Building Management screen for Field of Recycling Drones showing required items and no matching inventory items.",
+            "caption": null,
+            "width": 2388,
+            "height": 1668,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 210,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Unused-evidence/IMG_1560-300x210.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 715,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Unused-evidence/IMG_1560-1024x715.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 105,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Unused-evidence/IMG_1560-150x105.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 536,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Unused-evidence/IMG_1560-768x536.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Unused-evidence/IMG_1560-200x200.webp"
+                },
+                "2048x2048": {
+                    "width": 2048,
+                    "height": 1431,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Unused-evidence/IMG_1560-2048x1431.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 251,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Unused-evidence/IMG_1560-360x251.webp"
+                }
+            }
+        },
+        "FOE/Unused-evidence/IMG_1593.webp": {
+            "attachment_id": 52275,
+            "canonical_path": "FOE/Unused-evidence/IMG_1593.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Unused-evidence/IMG_1593.webp",
+            "mime_type": "image/webp",
+            "title": "IMG_1593",
+            "alt_text": "Forge of Empires Storage screen showing multiple selection and upgrade kits.",
+            "caption": null,
+            "width": 2388,
+            "height": 1668,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 210,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Unused-evidence/IMG_1593-300x210.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 715,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Unused-evidence/IMG_1593-1024x715.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 105,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Unused-evidence/IMG_1593-150x105.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 536,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Unused-evidence/IMG_1593-768x536.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Unused-evidence/IMG_1593-200x200.webp"
+                },
+                "2048x2048": {
+                    "width": 2048,
+                    "height": 1431,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Unused-evidence/IMG_1593-2048x1431.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 251,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Unused-evidence/IMG_1593-360x251.webp"
+                }
+            }
+        },
+        "FOE/Unused-evidence/IMG_1594.webp": {
+            "attachment_id": 52274,
+            "canonical_path": "FOE/Unused-evidence/IMG_1594.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Unused-evidence/IMG_1594.webp",
+            "mime_type": "image/webp",
+            "title": "IMG_1594",
+            "alt_text": "Forge of Empires Storage screen showing multiple selection and upgrade kits.",
+            "caption": null,
+            "width": 2388,
+            "height": 1668,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 210,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Unused-evidence/IMG_1594-300x210.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 715,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Unused-evidence/IMG_1594-1024x715.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 105,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Unused-evidence/IMG_1594-150x105.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 536,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Unused-evidence/IMG_1594-768x536.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Unused-evidence/IMG_1594-200x200.webp"
+                },
+                "2048x2048": {
+                    "width": 2048,
+                    "height": 1431,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Unused-evidence/IMG_1594-2048x1431.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 251,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Unused-evidence/IMG_1594-360x251.webp"
+                }
+            }
+        },
+        "FOE/Unused-evidence/IMG_1595.webp": {
+            "attachment_id": 52273,
+            "canonical_path": "FOE/Unused-evidence/IMG_1595.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Unused-evidence/IMG_1595.webp",
+            "mime_type": "image/webp",
+            "title": "IMG_1595",
+            "alt_text": "Forge of Empires city view showing an open area with buildings, roads and shoreline.",
+            "caption": null,
+            "width": 2388,
+            "height": 1668,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 210,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Unused-evidence/IMG_1595-300x210.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 715,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Unused-evidence/IMG_1595-1024x715.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 105,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Unused-evidence/IMG_1595-150x105.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 536,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Unused-evidence/IMG_1595-768x536.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Unused-evidence/IMG_1595-200x200.webp"
+                },
+                "2048x2048": {
+                    "width": 2048,
+                    "height": 1431,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Unused-evidence/IMG_1595-2048x1431.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 251,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Unused-evidence/IMG_1595-360x251.webp"
+                }
+            }
+        },
+        "FOE/Unused-evidence/IMG_1596.webp": {
+            "attachment_id": 52272,
+            "canonical_path": "FOE/Unused-evidence/IMG_1596.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Unused-evidence/IMG_1596.webp",
+            "mime_type": "image/webp",
+            "title": "IMG_1596",
+            "alt_text": "Forge of Empires city view showing buildings and roads in the same area.",
+            "caption": null,
+            "width": 2388,
+            "height": 1668,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 210,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Unused-evidence/IMG_1596-300x210.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 715,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Unused-evidence/IMG_1596-1024x715.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 105,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Unused-evidence/IMG_1596-150x105.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 536,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Unused-evidence/IMG_1596-768x536.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Unused-evidence/IMG_1596-200x200.webp"
+                },
+                "2048x2048": {
+                    "width": 2048,
+                    "height": 1431,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Unused-evidence/IMG_1596-2048x1431.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 251,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Unused-evidence/IMG_1596-360x251.webp"
+                }
+            }
+        },
+        "FOE/Yukitomo/IMG_1561.webp": {
+            "attachment_id": 52271,
+            "canonical_path": "FOE/Yukitomo/IMG_1561.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1561.webp",
+            "mime_type": "image/webp",
+            "title": "IMG_1561",
+            "alt_text": "Building Management screen for Yukitomo Tower showing the building level, required upgrade items and matching inventory items.",
+            "caption": null,
+            "width": 2388,
+            "height": 1668,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 210,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1561-300x210.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 715,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1561-1024x715.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 105,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1561-150x105.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 536,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1561-768x536.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1561-200x200.webp"
+                },
+                "2048x2048": {
+                    "width": 2048,
+                    "height": 1431,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1561-2048x1431.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 251,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1561-360x251.webp"
+                }
+            }
+        },
+        "FOE/Yukitomo/IMG_1562.webp": {
+            "attachment_id": 52270,
+            "canonical_path": "FOE/Yukitomo/IMG_1562.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1562.webp",
+            "mime_type": "image/webp",
+            "title": "IMG_1562",
+            "alt_text": "Fragments window showing progress towards a Yukitomo Imperial City Selection Kit.",
+            "caption": null,
+            "width": 2388,
+            "height": 1668,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 210,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1562-300x210.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 715,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1562-1024x715.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 105,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1562-150x105.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 536,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1562-768x536.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1562-200x200.webp"
+                },
+                "2048x2048": {
+                    "width": 2048,
+                    "height": 1431,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1562-2048x1431.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 251,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1562-360x251.webp"
+                }
+            }
+        },
+        "FOE/Yukitomo/IMG_1563.webp": {
+            "attachment_id": 52269,
+            "canonical_path": "FOE/Yukitomo/IMG_1563.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1563.webp",
+            "mime_type": "image/webp",
+            "title": "IMG_1563",
+            "alt_text": "Yukitomo Imperial City Selection Kit screen showing available building upgrade choices.",
+            "caption": null,
+            "width": 2388,
+            "height": 1668,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 210,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1563-300x210.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 715,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1563-1024x715.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 105,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1563-150x105.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 536,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1563-768x536.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1563-200x200.webp"
+                },
+                "2048x2048": {
+                    "width": 2048,
+                    "height": 1431,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1563-2048x1431.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 251,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1563-360x251.webp"
+                }
+            }
+        },
+        "FOE/Yukitomo/IMG_1564.webp": {
+            "attachment_id": 52268,
+            "canonical_path": "FOE/Yukitomo/IMG_1564.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1564.webp",
+            "mime_type": "image/webp",
+            "title": "IMG_1564",
+            "alt_text": "Fragments window showing progress towards a Yukitomo Tower upgrade item.",
+            "caption": null,
+            "width": 2388,
+            "height": 1668,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 210,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1564-300x210.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 715,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1564-1024x715.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 105,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1564-150x105.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 536,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1564-768x536.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1564-200x200.webp"
+                },
+                "2048x2048": {
+                    "width": 2048,
+                    "height": 1431,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1564-2048x1431.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 251,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1564-360x251.webp"
+                }
+            }
+        },
+        "FOE/Yukitomo/IMG_1565.webp": {
+            "attachment_id": 52267,
+            "canonical_path": "FOE/Yukitomo/IMG_1565.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1565.webp",
+            "mime_type": "image/webp",
+            "title": "IMG_1565",
+            "alt_text": "Yukitomo Tower Selection Kit offering a choice between Yukitomo Tower and an upgrade kit.",
+            "caption": null,
+            "width": 2388,
+            "height": 1668,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 210,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1565-300x210.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 715,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1565-1024x715.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 105,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1565-150x105.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 536,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1565-768x536.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1565-200x200.webp"
+                },
+                "2048x2048": {
+                    "width": 2048,
+                    "height": 1431,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1565-2048x1431.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 251,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1565-360x251.webp"
+                }
+            }
+        },
+        "FOE/Yukitomo/IMG_1566.webp": {
+            "attachment_id": 52266,
+            "canonical_path": "FOE/Yukitomo/IMG_1566.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1566.webp",
+            "mime_type": "image/webp",
+            "title": "IMG_1566",
+            "alt_text": "Yukitomo Tower Upgrade Kit screen showing several available Yukitomo Tower upgrade choices.",
+            "caption": null,
+            "width": 2388,
+            "height": 1668,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 210,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1566-300x210.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 715,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1566-1024x715.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 105,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1566-150x105.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 536,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1566-768x536.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1566-200x200.webp"
+                },
+                "2048x2048": {
+                    "width": 2048,
+                    "height": 1431,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1566-2048x1431.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 251,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1566-360x251.webp"
+                }
+            }
+        },
+        "FOE/Yukitomo/IMG_1567.webp": {
+            "attachment_id": 52265,
+            "canonical_path": "FOE/Yukitomo/IMG_1567.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1567.webp",
+            "mime_type": "image/webp",
+            "title": "IMG_1567",
+            "alt_text": "Yukitomo Tower Upgrade Kit screen showing another set of available Yukitomo Tower upgrade choices.",
+            "caption": null,
+            "width": 2388,
+            "height": 1668,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 210,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1567-300x210.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 715,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1567-1024x715.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 105,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1567-150x105.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 536,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1567-768x536.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1567-200x200.webp"
+                },
+                "2048x2048": {
+                    "width": 2048,
+                    "height": 1431,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1567-2048x1431.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 251,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Yukitomo/IMG_1567-360x251.webp"
+                }
+            }
+        }
+    }
+}

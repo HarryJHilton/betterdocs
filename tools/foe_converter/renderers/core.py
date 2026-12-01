@@ -9,6 +9,7 @@ from markdown_it import MarkdownIt
 from ..media import MediaResolver
 
 _WIKILINK_RE = re.compile(r"\[\[([^\]|]+)(?:\|([^\]]+))?\]\]")
+_IMAGE_EMBED_RE = re.compile(r"^!\[\[([^\]]+)\]\]$")
 _CALLOUT_RE = re.compile(r"^>\s*\[!([A-Za-z]+)\](?:\s+(.+))?\s*$")
 _SUPPORTED_CALLOUTS = {"NOTE", "TIP", "IMPORTANT", "WARNING", "EXAMPLE"}
 
@@ -44,6 +45,29 @@ def resolve_wikilinks(
 
     return _WIKILINK_RE.sub(replace, source)
 
+def _render_image_embed(
+    source: str,
+    media_resolver: MediaResolver | None,
+) -> str | None:
+    match = _IMAGE_EMBED_RE.fullmatch(source.strip())
+    if not match or media_resolver is None:
+        return None
+
+    asset = media_resolver.resolve(match.group(1))
+
+    body = (
+        '<figure class="wp-block-image">'
+        f'<img src="{html.escape(asset.canonical_url, quote=True)}" '
+        f'alt="{html.escape(asset.alt_text, quote=True)}" '
+        f'class="wp-image-{asset.attachment_id}"/>'
+        '</figure>'
+    )
+
+    return _gutenberg_block(
+        "image",
+        body,
+        f'{{"id":{asset.attachment_id}}}',
+    )
 
 def _render_inline(markdown: MarkdownIt, text: str) -> str:
     return markdown.renderInline(text).strip()
@@ -217,6 +241,10 @@ def render_markdown(
     source = "\n".join(lines).strip("\n")
     if not source.strip():
         return ""
+    
+    image_block = _render_image_embed(source, media_resolver)
+    if image_block is not None:
+        return image_block
 
     markdown = MarkdownIt("commonmark", {"html": True, "linkify": True}).enable("table")
     source = resolve_wikilinks(source, slug_map=slug_map, docs_base_url=docs_base_url)

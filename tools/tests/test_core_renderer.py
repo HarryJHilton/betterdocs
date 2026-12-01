@@ -60,3 +60,35 @@ def test_markdown_table_becomes_gutenberg_table():
     assert "<td>Camelot</td>" in output
     assert "</figure>" in output
     assert "<!-- /wp:table -->" in output
+
+
+def test_obsidian_image_becomes_core_image_block():
+    from pathlib import Path
+
+    from foe_converter.media import MediaResolver, load_media_manifest
+
+    manifest_path = (
+        Path(__file__).resolve().parents[1]
+        / "data"
+        / "foe_media_manifest.json"
+    )
+    resolver = MediaResolver(load_media_manifest(manifest_path))
+
+    output = render_markdown(
+        ["![[FOE/Camelot-Pendragon/IMG_1574.webp]]"],
+        media_resolver=resolver,
+    )
+
+    assert "<!-- wp:image" in output
+    assert 'class="wp-block-image' in output
+    assert "wp-image-52295" in output
+
+    assert (
+        'src="https://harryhilton.com/wp-content/uploads/'
+        'FOE/Camelot-Pendragon/IMG_1574.webp"'
+    ) in output
+
+    assert (
+        'alt="Building Management screen for Ascended Sword in the Lake, '
+        'showing required upgrade items and matching items in inventory."'
+    ) in output

@@ -1,5 +1,14 @@
-from foe_converter import Converter
+from pathlib import Path
 
+from foe_converter import Converter
+from foe_converter.media import MediaResolver, load_media_manifest
+
+
+REAL_MANIFEST = (
+    Path(__file__).resolve().parents[1]
+    / "data"
+    / "foe_media_manifest.json"
+)
 
 def test_converter_creates_columns():
     source = """:::functions
@@ -213,6 +222,21 @@ Text.
     assert 'Decide what to do' in result.output
     _assert_balanced_blocks(result.output)
 
+def test_slider_renders_essential_blocks_image_slider():
+    source = """:::slider
+![[FOE/Yukitomo/IMG_1561.webp]]
+![[FOE/Yukitomo/IMG_1562.webp]]
+:::
+"""
+
+    resolver = MediaResolver(load_media_manifest(REAL_MANIFEST))
+    result = Converter(media_resolver=resolver).convert(source)
+
+    assert not result.has_errors
+    assert "<!-- wp:essential-blocks/slider " in result.output
+    assert "eb-slider-type-image" in result.output
+    assert "IMG_1561.webp" in result.output
+    assert "IMG_1562.webp" in result.output
 
 def test_decision_precedes_progression_and_components_are_separate_groups():
     source = """:::decision
