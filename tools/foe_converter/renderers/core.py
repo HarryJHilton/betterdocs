@@ -144,6 +144,32 @@ def _render_tokens(markdown: MarkdownIt, source: str) -> str:
             output.append(_gutenberg_block("list", html_list, '{"ordered":true}' if token.type == "ordered_list_open" else ""))
             index = end + 1
             continue
+        if token.type == "table_open":
+            end = index + 1
+            depth = 1
+            while end < len(tokens):
+                if tokens[end].type == "table_open":
+                    depth += 1
+                elif tokens[end].type == "table_close":
+                    depth -= 1
+                    if depth == 0:
+                        break
+                end += 1
+
+            table_html = markdown.renderer.render(
+                tokens[index : end + 1],
+                markdown.options,
+                {},
+            ).strip()
+
+            body = (
+                '<figure class="wp-block-table">\n'
+                f"{table_html}\n"
+                "</figure>"
+            )
+            output.append(_gutenberg_block("table", body))
+            index = end + 1
+            continue
         if token.type == "fence":
             language = (token.info or "").strip().split()[0] if token.info else ""
             escaped = html.escape(token.content.rstrip("\n"))
@@ -190,7 +216,7 @@ def render_markdown(
     if not source.strip():
         return ""
 
-    markdown = MarkdownIt("commonmark", {"html": True, "linkify": True})
+    markdown = MarkdownIt("commonmark", {"html": True, "linkify": True}).enable("table")
     source = resolve_wikilinks(source, slug_map=slug_map, docs_base_url=docs_base_url)
     rendered: list[str] = []
     for kind, value in _split_callouts(source.splitlines()):
