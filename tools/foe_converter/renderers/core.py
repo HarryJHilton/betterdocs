@@ -6,6 +6,7 @@ from collections.abc import Mapping
 from urllib.parse import quote
 
 from markdown_it import MarkdownIt
+from ..media import MediaResolver
 
 _WIKILINK_RE = re.compile(r"\[\[([^\]|]+)(?:\|([^\]]+))?\]\]")
 _CALLOUT_RE = re.compile(r"^>\s*\[!([A-Za-z]+)\](?:\s+(.+))?\s*$")
@@ -211,6 +212,7 @@ def render_markdown(
     *,
     slug_map: Mapping[str, str] | None = None,
     docs_base_url: str = "https://harryhilton.com/docs/",
+    media_resolver: MediaResolver | None = None,
 ) -> str:
     source = "\n".join(lines).strip("\n")
     if not source.strip():
