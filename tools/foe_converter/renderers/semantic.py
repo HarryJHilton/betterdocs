@@ -4,9 +4,11 @@ from html import escape
 import re
 
 from ..model import Node
+from ..media import MediaResolver
 from .core import render_markdown
 from .mermaid_lightbox import LIGHTBOX_SCRIPT, MermaidRoute, render_mermaid_lightbox
 from .essential_timeline import render_essential_timeline
+from .essential_slider import render_essential_slider
 
 _MERMAID_FENCE = re.compile(r"```mermaid\s*\n(.*?)\n```", re.IGNORECASE | re.DOTALL)
 
@@ -130,14 +132,29 @@ def _render_markdown_with_routes(lines: list[str], route_name: str | None = None
     return "\n".join(part for part in output if part)
 
 
-def _render_children(node: Node, route_name: str | None = None) -> str:
-    parts = [render_node(child, route_name=route_name) for child in node.children]
+def _render_children(
+    node: Node,
+    route_name: str | None = None,
+    media_resolver: MediaResolver | None = None,
+) -> str:
+    parts = [
+        render_node(
+            child,
+            route_name=route_name,
+            media_resolver=media_resolver,
+        )
+        for child in node.children
+    ]
     return "\n".join(part for part in parts if part)
 
 
-def render_node(node: Node, route_name: str | None = None) -> str:
+def render_node(
+    node: Node,
+    route_name: str | None = None,
+    media_resolver: MediaResolver | None = None,
+) -> str:
     if node.kind == "document":
-        body = _render_children(node)
+        body = _render_children(node, media_resolver=media_resolver)
         if 'class="guide-route ' in body:
             body += "\n" + _custom_html(f"<script>{LIGHTBOX_SCRIPT}</script>")
         return body
@@ -149,7 +166,7 @@ def render_node(node: Node, route_name: str | None = None) -> str:
         return (
             '<!-- wp:columns {"className":"guide-functions"} -->\n'
             '<div class="wp-block-columns guide-functions">\n'
-            f'{_render_children(node)}\n'
+            f'{_render_children(node, media_resolver=media_resolver)}\n'
             '</div>\n'
             '<!-- /wp:columns -->'
         )
@@ -161,7 +178,11 @@ def render_node(node: Node, route_name: str | None = None) -> str:
             part
             for part in (
                 _paragraph(label, "guide-function-label"),
-                _render_children(node, route_name=route_key),
+                _render_children(
+                    node,
+                    route_name=route_key,
+                    media_resolver=media_resolver,
+                ),
             )
             if part
         )
@@ -176,6 +197,9 @@ def render_node(node: Node, route_name: str | None = None) -> str:
     if node.kind == "decision":
         return _render_decision(node)
 
+    if node.kind == "slider":
+        return render_essential_slider(node, media_resolver)
+    
     if node.kind == "progression":
         return render_essential_timeline(node)
 

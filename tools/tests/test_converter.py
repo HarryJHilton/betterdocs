@@ -234,10 +234,14 @@ def test_slider_renders_essential_blocks_image_slider():
 
     assert not result.has_errors
     assert "<!-- wp:essential-blocks/slider " in result.output
+    assert '"autoplaySpeed":5000' in result.output
+    assert '"speed":3000' in result.output
     assert "eb-slider-type-image" in result.output
     assert "IMG_1561.webp" in result.output
     assert "IMG_1562.webp" in result.output
-
+    assert '"showLightbox":true' in result.output
+    assert 'data-lightbox="true"' in result.output
+    
 def test_decision_precedes_progression_and_components_are_separate_groups():
     source = """:::decision
 ## Decide
