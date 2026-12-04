@@ -4,6 +4,7 @@ import argparse
 from pathlib import Path
 
 from .converter import Converter
+from .media import MediaResolver, load_media_manifest
 
 
 def main() -> int:
@@ -12,9 +13,16 @@ def main() -> int:
     parser.add_argument("destination", type=Path)
     args = parser.parse_args()
 
-    result = Converter().convert(args.source.read_text(encoding="utf-8"))
+    manifest_path = Path(__file__).resolve().parents[1] / "data" / "foe_media_manifest.json"
+    media_resolver = MediaResolver(load_media_manifest(manifest_path))
+
+    result = Converter(media_resolver=media_resolver).convert(
+        args.source.read_text(encoding="utf-8")
+    )
+    
     for item in result.diagnostics:
         print(f"{item.level.upper()} line {item.line_number}: {item.message}")
+    
     if result.has_errors:
         return 1
     args.destination.write_text(result.output + "\n", encoding="utf-8", newline="\n")
