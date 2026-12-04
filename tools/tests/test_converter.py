@@ -264,3 +264,21 @@ Text.
     assert not result.has_errors
     assert result.output.index('guide-decision') < result.output.index('wp:essential-blocks/timeline')
     _assert_balanced_blocks(result.output)
+
+def test_filterable_gallery_groups_images_by_parent_folder():
+    resolver = MediaResolver(load_media_manifest(REAL_MANIFEST))
+
+    source = """:::filterable-gallery group-by=folder
+![[FOE/Camelot-Pendragon/IMG_1582.webp]]
+![[FOE/Yukitomo/IMG_1563.webp]]
+![[FOE/Pagan-harvest/IMG_1597.webp]]
+:::
+"""
+
+    result = Converter(media_resolver=resolver).convert(source)
+
+    assert not result.has_errors
+    assert "<!-- wp:essential-blocks/image-gallery " in result.output
+    assert "Camelot-Pendragon" in result.output
+    assert "Yukitomo" in result.output
+    assert "Pagan-harvest" in result.output

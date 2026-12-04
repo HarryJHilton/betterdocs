@@ -9,6 +9,7 @@ from .core import render_markdown
 from .mermaid_lightbox import LIGHTBOX_SCRIPT, MermaidRoute, render_mermaid_lightbox
 from .essential_timeline import render_essential_timeline
 from .essential_slider import render_essential_slider
+from .essential_filterable_gallery import render_essential_filterable_gallery
 
 _MERMAID_FENCE = re.compile(r"```mermaid\s*\n(.*?)\n```", re.IGNORECASE | re.DOTALL)
 
@@ -199,6 +200,9 @@ def render_node(
 
     if node.kind == "slider":
         return render_essential_slider(node, media_resolver)
+    
+    if node.kind == "filterable-gallery":
+        return render_essential_filterable_gallery(node, media_resolver)    
     
     if node.kind == "progression":
         return render_essential_timeline(node)

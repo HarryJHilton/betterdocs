@@ -51,3 +51,25 @@ def test_slider_container_is_parsed():
         "![[FOE/Yukitomo/IMG_1561.webp]]",
         "![[FOE/Yukitomo/IMG_1562.webp]]",
     ]
+    
+def test_filterable_gallery_group_by_folder_is_parsed():
+    source = """:::filterable-gallery group-by=folder
+![[FOE/Camelot-Pendragon/IMG_1582.webp]]
+![[FOE/Yukitomo/IMG_1563.webp]]
+![[FOE/Pagan-harvest/IMG_1597.webp]]
+:::"""
+
+    root, diagnostics = parse_document(source)
+
+    assert diagnostics == []
+    assert len(root.children) == 1
+
+    gallery = root.children[0]
+    assert gallery.kind == "filterable-gallery"
+    assert gallery.argument == "group-by=folder"
+    assert gallery.children[0].lines == [
+        "![[FOE/Camelot-Pendragon/IMG_1582.webp]]",
+        "![[FOE/Yukitomo/IMG_1563.webp]]",
+        "![[FOE/Pagan-harvest/IMG_1597.webp]]",
+    ]
+    

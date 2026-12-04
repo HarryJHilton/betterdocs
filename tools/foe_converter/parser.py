@@ -4,7 +4,7 @@ import re
 
 from .model import Diagnostic, Node
 
-OPEN_RE = re.compile(r"^:::(functions|function|decision|progression|step|slider)(?:\s+(.+?))?\s*$", re.I)
+OPEN_RE = re.compile(r"^:::(functions|function|decision|progression|step|slider|filterable-gallery)(?:\s+(.+?))?\s*$", re.I)
 CLOSE_RE = re.compile(r"^:::\s*$")
 
 
@@ -46,3 +46,6 @@ def parse_document(text: str) -> tuple[Node, list[Diagnostic]]:
     for node in stack[1:]:
         diagnostics.append(Diagnostic("error", f"Unclosed {node.kind} container", node.line_number))
     return root, diagnostics
+
+   
+    
