@@ -10,6 +10,7 @@ REAL_MANIFEST = (
     / "foe_media_manifest.json"
 )
 
+
 def test_converter_creates_columns():
     source = """:::functions
 :::function CITY
@@ -222,6 +223,7 @@ Text.
     assert 'Decide what to do' in result.output
     _assert_balanced_blocks(result.output)
 
+
 def test_slider_renders_essential_blocks_image_slider():
     source = """:::slider
 ![[FOE/Yukitomo/IMG_1561.webp]]
@@ -241,7 +243,8 @@ def test_slider_renders_essential_blocks_image_slider():
     assert "IMG_1562.webp" in result.output
     assert '"showLightbox":true' in result.output
     assert 'data-lightbox="true"' in result.output
-    
+
+
 def test_decision_precedes_progression_and_components_are_separate_groups():
     source = """:::decision
 ## Decide
@@ -265,6 +268,7 @@ Text.
     assert result.output.index('guide-decision') < result.output.index('wp:essential-blocks/timeline')
     _assert_balanced_blocks(result.output)
 
+
 def test_filterable_gallery_groups_images_by_parent_folder():
     resolver = MediaResolver(load_media_manifest(REAL_MANIFEST))
 
@@ -282,3 +286,7 @@ def test_filterable_gallery_groups_images_by_parent_folder():
     assert "Camelot-Pendragon" in result.output
     assert "Yukitomo" in result.output
     assert "Pagan-harvest" in result.output
+    assert "<figure>" not in result.output
+    assert result.output.count(
+        'class="eb-gallery-img-content'
+    ) == 3
