@@ -3,6 +3,10 @@
 
 * text=auto
 
+.gitattributes text eol=lf
+.gitignore     text eol=lf
+*.toml         text eol=lf
+
 *.md    text eol=lf
 *.py    text eol=lf
 *.php   text eol=lf
