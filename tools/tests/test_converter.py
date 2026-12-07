@@ -245,6 +245,31 @@ def test_slider_renders_essential_blocks_image_slider():
     assert 'data-lightbox="true"' in result.output
 
 
+def test_image_comparison_resolves_real_pair_2_media():
+    source = """:::image-comparison
+![[FOE/Building-Management/IMG_1632.webp]]
+![[FOE/Building-Management/S0002.webp]]
+:::
+"""
+
+    resolver = MediaResolver(load_media_manifest(REAL_MANIFEST))
+    result = Converter(media_resolver=resolver).convert(source)
+
+    assert not result.has_errors
+    assert "<!-- wp:essential-blocks/image-comparison " in result.output
+    assert '"leftImageId":52386' in result.output
+    assert '"rightImageId":52385' in result.output
+    assert "FOE/Building-Management/IMG_1632.webp" in result.output
+    assert "FOE/Building-Management/S0002.webp" in result.output
+    assert 'data-vertical-mode="false"' in result.output
+    assert 'data-hover="true"' in result.output
+    assert 'data-show-label="false"' in result.output
+    assert 'data-slider-position="50"' in result.output
+    assert 'data-line-width="4"' in result.output
+    assert 'data-handle="false"' in result.output
+    assert "<!-- /wp:essential-blocks/image-comparison -->" in result.output
+
+
 def test_decision_precedes_progression_and_components_are_separate_groups():
     source = """:::decision
 ## Decide

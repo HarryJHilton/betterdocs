@@ -5,6 +5,327 @@
         "uploads_url": "https://harryhilton.com/wp-content/uploads"
     },
     "media": {
+        "FOE/Building-Management/IMG_1629.webp": {
+            "attachment_id": 52389,
+            "canonical_path": "FOE/Building-Management/IMG_1629.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/IMG_1629.webp",
+            "mime_type": "image/webp",
+            "title": "IMG_1629",
+            "alt_text": "Forge of Empires city view on iPad showing the large Build, Research and Map controls.",
+            "caption": null,
+            "width": 2388,
+            "height": 1668,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 210,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/IMG_1629-300x210.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 715,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/IMG_1629-1024x715.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 105,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/IMG_1629-150x105.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 536,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/IMG_1629-768x536.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/IMG_1629-200x200.webp"
+                },
+                "2048x2048": {
+                    "width": 2048,
+                    "height": 1431,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/IMG_1629-2048x1431.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 251,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/IMG_1629-360x251.webp"
+                }
+            }
+        },
+        "FOE/Building-Management/IMG_1630.webp": {
+            "attachment_id": 52387,
+            "canonical_path": "FOE/Building-Management/IMG_1630.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/IMG_1630.webp",
+            "mime_type": "image/webp",
+            "title": "IMG_1630",
+            "alt_text": "",
+            "caption": null,
+            "width": 2388,
+            "height": 1668,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 210,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/IMG_1630-300x210.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 715,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/IMG_1630-1024x715.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 105,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/IMG_1630-150x105.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 536,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/IMG_1630-768x536.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/IMG_1630-200x200.webp"
+                },
+                "2048x2048": {
+                    "width": 2048,
+                    "height": 1431,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/IMG_1630-2048x1431.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 251,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/IMG_1630-360x251.webp"
+                }
+            }
+        },
+        "FOE/Building-Management/IMG_1631.webp": {
+            "attachment_id": 52388,
+            "canonical_path": "FOE/Building-Management/IMG_1631.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/IMG_1631.webp",
+            "mime_type": "image/webp",
+            "title": "IMG_1631",
+            "alt_text": "",
+            "caption": null,
+            "width": 2388,
+            "height": 1668,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 210,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/IMG_1631-300x210.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 715,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/IMG_1631-1024x715.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 105,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/IMG_1631-150x105.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 536,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/IMG_1631-768x536.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/IMG_1631-200x200.webp"
+                },
+                "2048x2048": {
+                    "width": 2048,
+                    "height": 1431,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/IMG_1631-2048x1431.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 251,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/IMG_1631-360x251.webp"
+                }
+            }
+        },
+        "FOE/Building-Management/IMG_1632.webp": {
+            "attachment_id": 52386,
+            "canonical_path": "FOE/Building-Management/IMG_1632.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/IMG_1632.webp",
+            "mime_type": "image/webp",
+            "title": "IMG_1632",
+            "alt_text": "Forge of Empires Upgrade mode on iPad, with eligible city buildings highlighted and the Cancel control visible.",
+            "caption": null,
+            "width": 2388,
+            "height": 1668,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 210,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/IMG_1632-300x210.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 715,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/IMG_1632-1024x715.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 105,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/IMG_1632-150x105.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 536,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/IMG_1632-768x536.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/IMG_1632-200x200.webp"
+                },
+                "2048x2048": {
+                    "width": 2048,
+                    "height": 1431,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/IMG_1632-2048x1431.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 251,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/IMG_1632-360x251.webp"
+                }
+            }
+        },
+        "FOE/Building-Management/S0001.webp": {
+            "attachment_id": 52384,
+            "canonical_path": "FOE/Building-Management/S0001.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/S0001.webp",
+            "mime_type": "image/webp",
+            "title": "S0001",
+            "alt_text": "Forge of Empires desktop city view showing the compact Building Menu controls at the top of the screen.",
+            "caption": null,
+            "width": 1539,
+            "height": 955,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 186,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/S0001-300x186.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 635,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/S0001-1024x635.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 93,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/S0001-150x93.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 477,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/S0001-768x477.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/S0001-200x200.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 223,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/S0001-360x223.webp"
+                }
+            }
+        },
+        "FOE/Building-Management/S0002.webp": {
+            "attachment_id": 52385,
+            "canonical_path": "FOE/Building-Management/S0002.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/S0002.webp",
+            "mime_type": "image/webp",
+            "title": "S0002",
+            "alt_text": "Forge of Empires Upgrade mode on desktop, with eligible city buildings highlighted beneath the top Building Menu.",
+            "caption": null,
+            "width": 1543,
+            "height": 953,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 185,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/S0002-300x185.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 632,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/S0002-1024x632.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 93,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/S0002-150x93.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 474,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/S0002-768x474.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/S0002-200x200.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 222,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/S0002-360x222.webp"
+                }
+            }
+        },
+        "FOE/Building-Management/S0003.webp": {
+            "attachment_id": 52383,
+            "canonical_path": "FOE/Building-Management/S0003.webp",
+            "canonical_url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/S0003.webp",
+            "mime_type": "image/webp",
+            "title": "S0003",
+            "alt_text": "",
+            "caption": null,
+            "width": 1546,
+            "height": 955,
+            "sizes": {
+                "medium": {
+                    "width": 300,
+                    "height": 185,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/S0003-300x185.webp"
+                },
+                "large": {
+                    "width": 1024,
+                    "height": 633,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/S0003-1024x633.webp"
+                },
+                "thumbnail": {
+                    "width": 150,
+                    "height": 93,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/S0003-150x93.webp"
+                },
+                "medium_large": {
+                    "width": 768,
+                    "height": 474,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/S0003-768x474.webp"
+                },
+                "maxgallery-meta-image-thumb-large": {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/S0003-200x200.webp"
+                },
+                "betterdocs-category-thumb": {
+                    "width": 360,
+                    "height": 222,
+                    "url": "https://harryhilton.com/wp-content/uploads/FOE/Building-Management/S0003-360x222.webp"
+                }
+            }
+        },
         "FOE/Camelot-Pendragon/IMG_1574.webp": {
             "attachment_id": 52295,
             "canonical_path": "FOE/Camelot-Pendragon/IMG_1574.webp",

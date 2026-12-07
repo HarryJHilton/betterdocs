@@ -197,5 +197,10 @@ Return to the four choices:
 
 :::
 
+:::image-comparison
+![[FOE/Building-Management/IMG_1632.webp]]
+![[FOE/Building-Management/S0002.webp]]
+:::
+
 > [!TIP]
 > Building Management helps establish what is possible. It does not decide what is strategically right for your city.

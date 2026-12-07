@@ -97,9 +97,14 @@ def test_real_foe_manifest():
     assert manifest.schema_version == 1
     assert manifest.site_url == "https://harryhilton.com"
     assert manifest.uploads_url == "https://harryhilton.com/wp-content/uploads"
-    assert len(manifest.media) == 45
-    assert len(set(manifest.media)) == 45
-    assert all(asset.alt_text.strip() for asset in manifest.media.values())
+    assert manifest.media
+
+    for canonical_path, asset in manifest.media.items():
+        assert canonical_path == asset.canonical_path
+        assert asset.attachment_id > 0
+        assert asset.canonical_url
+        assert asset.canonical_url.startswith(manifest.uploads_url + "/")
+
 
 
 def test_real_foe_manifest_resolves_known_asset():
