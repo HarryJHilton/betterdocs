@@ -1,7 +1,12 @@
 # Updated Building Management System: A Practical User Guide
 
 > [!NOTE]
-> Tested on iPad using examples from the author's own city. Your buildings, upgrade levels, kits and available options will differ. PC/browser verification is pending.
+> Tested on iPad and desktop/browser using examples from the author's own city. The controls are functionally equivalent, although the layout differs and desktop hover states provide additional explanatory information. Your buildings, upgrade levels, kits and available options will differ.
+
+:::image-comparison
+![[FOE/Building-Management/IMG_1629.webp]]
+![[FOE/Building-Management/S0001.webp]]
+:::
 
 ## Introduction: Building Management has changed more than one screen
 
