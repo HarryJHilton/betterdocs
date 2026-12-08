@@ -1,4 +1,4 @@
-# Updated Building Management System: A Practical User Guide
+﻿# Updated Building Management System: A Practical User Guide
 
 > [!NOTE]
 > Tested on iPad and desktop/browser using examples from the author's own city. The controls are functionally equivalent, although the layout differs and desktop hover states provide additional explanatory information. Your buildings, upgrade levels, kits and available options will differ.
@@ -35,7 +35,7 @@ This guide concentrates on the practical questions:
 :::function CITY
 ## Start with the City: What can I upgrade?
 
-Use **Build → Upgrade** when the question begins with the city rather than with a particular item in Inventory.
+Use **Build ÔåÆ Upgrade** when the question begins with the city rather than with a particular item in Inventory.
 
 The Upgrade view changes the city into a visual selection view. Buildings and other objects that currently have an available upgrade can be identified in their actual locations.
 
@@ -57,7 +57,7 @@ flowchart TD
 ```
 
 > [!NOTE]
-> The City route answers **“What can I upgrade?”** It does not by itself tell you everything you own or everything needed to complete a building's progression.
+> The City route answers **ÔÇ£What can I upgrade?ÔÇØ** It does not by itself tell you everything you own or everything needed to complete a building's progression.
 :::
 
 :::function INVENTORY
@@ -86,7 +86,7 @@ flowchart TD
 ```
 
 > [!IMPORTANT]
-> **Available does not mean “use it”.**
+> **Available does not mean ÔÇ£use itÔÇØ.**
 >
 > Finding that an item can be used is evidence of an opportunity, not necessarily a recommendation to use it immediately.
 :::
@@ -100,13 +100,13 @@ Building Management brings together information that helps you understand the bu
 
 The useful views include:
 
-- **In City** — see versions of the building currently placed in the city.
-- **Full Upgrade Path** — examine the building's available progression.
-- **Needed for one full building** — see what is required to complete one progression.
-- **Matching Inventory** — identify relevant material you already hold.
-- **View** — return to the city when you need to locate the relevant building.
+- **In City** ÔÇö see versions of the building currently placed in the city.
+- **Full Upgrade Path** ÔÇö examine the building's available progression.
+- **Needed for one full building** ÔÇö see what is required to complete one progression.
+- **Matching Inventory** ÔÇö identify relevant material you already hold.
+- **View** ÔÇö return to the city when you need to locate the relevant building.
 
-This is the route to use when the question has moved beyond **“Can I upgrade this?”** to **“What do I actually have, and what would I need to do next?”**
+This is the route to use when the question has moved beyond **ÔÇ£Can I upgrade this?ÔÇØ** to **ÔÇ£What do I actually have, and what would I need to do next?ÔÇØ**
 
 ### Route
 
@@ -134,10 +134,10 @@ flowchart TD
 
 The three routes help you identify and understand an opportunity. The next question is what you actually want to do with it.
 
-- **USE NOW** — act on the opportunity now.
-- **KEEP** — retain the item or building deliberately.
-- **UNDECIDED** — leave it unchanged until you have enough information.
-- **SAVE FOR FUTURE** — retain it for a later upgrade, future event or later city development.
+- **USE NOW** ÔÇö act on the opportunity now.
+- **KEEP** ÔÇö retain the item or building deliberately.
+- **UNDECIDED** ÔÇö leave it unchanged until you have enough information.
+- **SAVE FOR FUTURE** ÔÇö retain it for a later upgrade, future event or later city development.
 
 > [!IMPORTANT]
 > An available action is not automatically the right action. The Building Management tools provide information; the decision remains yours.
@@ -148,7 +148,7 @@ The three routes help you identify and understand an opportunity. The next quest
 
 The Camelot set provides a useful example of how the different Building Management views can work together.
 
-A player may already have part of the Camelot progression in the city while also holding related buildings, upgrade material or fragments in Inventory. The important question is therefore not simply **“Can I upgrade something?”**, but **“What do I already have, what can I build towards, and do I want to act now?”**
+A player may already have part of the Camelot progression in the city while also holding related buildings, upgrade material or fragments in Inventory. The important question is therefore not simply **ÔÇ£Can I upgrade something?ÔÇØ**, but **ÔÇ£What do I already have, what can I build towards, and do I want to act now?ÔÇØ**
 
 :::progression
 
@@ -167,7 +167,7 @@ Discovering an available opportunity is the beginning of the investigation, not 
 
 Use **Full Upgrade Path** to examine how the Camelot set develops towards **Pendragon**.
 
-This changes the question from **“Can I use this item?”** to **“Where does this item fit into the progression I am building?”**
+This changes the question from **ÔÇ£Can I use this item?ÔÇØ** to **ÔÇ£Where does this item fit into the progression I am building?ÔÇØ**
 :::
 
 :::step Inventory
