@@ -72,4 +72,134 @@ def test_filterable_gallery_group_by_folder_is_parsed():
         "![[FOE/Yukitomo/IMG_1563.webp]]",
         "![[FOE/Pagan-harvest/IMG_1597.webp]]",
     ]
-    
+
+def test_hotspot_outside_image_hotspots_is_error():
+    source = """:::hotspot x=15 y=33 marker=text text="A"
+## TEST
+
+Tooltip text.
+:::"""
+
+    root, diagnostics = parse_document(source)
+    diagnostics.extend(validate(root))
+
+    assert any(
+        item.level == "error"
+        and item.message == "hotspot must be inside image-hotspots"
+        for item in diagnostics
+    )
+
+
+def test_image_hotspots_requires_at_least_one_hotspot():
+    source = """:::image-hotspots
+![[FOE/Interface/IMG_1559.webp]]
+:::"""
+
+    root, diagnostics = parse_document(source)
+    diagnostics.extend(validate(root))
+
+    assert any(
+        item.level == "error"
+        and item.message == "image-hotspots requires at least one hotspot"
+        for item in diagnostics
+    )
+
+
+def test_hotspot_requires_valid_coordinates():
+    source = """:::image-hotspots
+![[FOE/Interface/IMG_1559.webp]]
+
+:::hotspot x=101 y=-1 marker=text text="A"
+## TEST
+
+Tooltip text.
+:::
+:::"""
+
+    root, diagnostics = parse_document(source)
+    diagnostics.extend(validate(root))
+
+    messages = [item.message for item in diagnostics if item.level == "error"]
+
+    assert "hotspot x must be between 0 and 100" in messages
+    assert "hotspot y must be between 0 and 100" in messages
+
+
+def test_hotspot_icon_marker_requires_icon():
+    source = """:::image-hotspots
+![[FOE/Interface/IMG_1559.webp]]
+
+:::hotspot x=15 y=33 marker=icon
+## TEST
+
+Tooltip text.
+:::
+:::"""
+
+    root, diagnostics = parse_document(source)
+    diagnostics.extend(validate(root))
+
+    assert any(
+        item.level == "error"
+        and item.message == "icon hotspot requires icon"
+        for item in diagnostics
+    )
+
+
+def test_hotspot_text_marker_requires_text():
+    source = """:::image-hotspots
+![[FOE/Interface/IMG_1559.webp]]
+
+:::hotspot x=15 y=33 marker=text
+## TEST
+
+Tooltip text.
+:::
+:::"""
+
+    root, diagnostics = parse_document(source)
+    diagnostics.extend(validate(root))
+
+    assert any(
+        item.level == "error"
+        and item.message == "text hotspot requires text"
+        for item in diagnostics
+    )
+
+
+def test_hotspot_rejects_unknown_marker_type():
+    source = """:::image-hotspots
+![[FOE/Interface/IMG_1559.webp]]
+
+:::hotspot x=15 y=33 marker=dot
+## TEST
+
+Tooltip text.
+:::
+:::"""
+
+    root, diagnostics = parse_document(source)
+    diagnostics.extend(validate(root))
+
+    assert any(
+        item.level == "error"
+        and item.message == "unsupported hotspot marker type: dot"
+        for item in diagnostics
+    )
+
+
+def test_hotspot_requires_heading_and_tooltip_content():
+    source = """:::image-hotspots
+![[FOE/Interface/IMG_1559.webp]]
+
+:::hotspot x=15 y=33 marker=text text="A"
+:::
+:::"""
+
+    root, diagnostics = parse_document(source)
+    diagnostics.extend(validate(root))
+
+    messages = [item.message for item in diagnostics]
+
+    assert "hotspot requires a tooltip heading" in messages
+    assert "hotspot requires tooltip content" in messages
