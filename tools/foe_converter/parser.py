@@ -4,7 +4,7 @@ import re
 
 from .model import Diagnostic, Node
 
-OPEN_RE = re.compile(r"^:::(functions|function|decision|progression|step|slider|filterable-gallery|image-comparison)(?:\s+(.+?))?\s*$", re.I)
+OPEN_RE = re.compile(r"^:::(functions|function|decision|progression|step|slider|filterable-gallery|image-comparison|image-hotspots|hotspot)(?:\s+(.+?))?\s*$", re.I)
 CLOSE_RE = re.compile(r"^:::\s*$")
 
 
