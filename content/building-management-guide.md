@@ -1,6 +1,6 @@
-<!-- wp:paragraph -->
-<p>﻿# Updated Building Management System: A Practical User Guide</p>
-<!-- /wp:paragraph -->
+<!-- wp:heading {"level":1} -->
+<h1>Updated Building Management System: A Practical User Guide</h1>
+<!-- /wp:heading -->
 <!-- wp:html -->
 <aside class="guide-callout guide-callout-note" data-callout-type="note">
   <p class="guide-callout-label">Note</p>

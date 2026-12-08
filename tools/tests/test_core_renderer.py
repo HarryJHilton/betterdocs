@@ -16,6 +16,17 @@ def test_core_gutenberg_blocks():
     assert '<pre class="foe-source-placeholder">' not in output
 
 
+
+def test_bom_prefixed_h1_renders_as_heading():
+    output = render_markdown([
+        "\ufeff# Updated Building Management System: A Practical User Guide",
+    ])
+
+    assert '<!-- wp:heading {"level":1} -->' in output
+    assert "<h1>Updated Building Management System: A Practical User Guide</h1>" in output
+    assert "\ufeff" not in output
+    assert "<p># Updated Building Management System" not in output
+
 def test_wikilink_uses_betterdocs_mapping():
     output = resolve_wikilinks(
         "See [[Great Buildings Prestige|Prestige guide]].",

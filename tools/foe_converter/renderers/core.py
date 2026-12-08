@@ -239,6 +239,7 @@ def render_markdown(
     media_resolver: MediaResolver | None = None,
 ) -> str:
     source = "\n".join(lines).strip("\n")
+    source = source.removeprefix("\ufeff")
     if not source.strip():
         return ""
     
